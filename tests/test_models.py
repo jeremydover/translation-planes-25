@@ -118,8 +118,10 @@ def implementation_signature(root, source_id, implementation_path):
         raise ValueError("%s: cannot find %s:=function(...)" %
                          (path, function_name))
     raw_parameters = match.group(1).strip()
-    if raw_parameters:
-        parameters = [p.strip() for p in raw_parameters.split(',')]
+    required_part = raw_parameters.split(':', 1)[0].strip()
+
+    if required_part:
+        parameters = [p.strip() for p in required_part.split(',')]
     else:
         parameters = []
     for parameter in parameters:
