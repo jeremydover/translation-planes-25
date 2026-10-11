@@ -79,7 +79,7 @@ The repository includes an automated test harness which, for each record in `mod
 3. loads the claimed reference model; and
 4. verifies the result using Magma's `IsIsomorphic`.
 
-Make sure to run the validation script from the main directory to ensure relative paths resolve correctly, e.g. `python tests/test_models_py3.py`. A successful test verifies that the stored implementation and instance data produce a plane isomorphic to the reference plane identified by the model record.
+Make sure to run the validation script from the main directory to ensure relative paths resolve correctly, e.g. `python tests/test_models.py`. A successful test verifies that the stored implementation and instance data produce a plane isomorphic to the reference plane identified by the model record.
 
 ## References
 

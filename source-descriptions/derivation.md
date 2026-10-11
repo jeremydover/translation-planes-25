@@ -16,7 +16,7 @@ Description: A sequence of point labels in the reference model which comprises a
 
 ### Example
 ```json
-{"sourcePlane":"pp25-s2","derivationSet":[626,627,628,629,630,631]}
+{"sourcePlane":"pp25-S2","derivationSet":[626,627,628,629,630,631]}
 ```
 
 ## Implementation

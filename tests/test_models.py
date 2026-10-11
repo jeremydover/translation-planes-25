@@ -3,11 +3,11 @@
 
 No third-party modules are required. Run from the dataset root:
 
-    python3 test_models_py3.py
+    python3 test_models.py
 
 or:
 
-    python3 test_models_py3.py --magma magma.exe
+    python3 test_models.py --magma magma.exe
 
 The harness reads planes.jsonl, sources.jsonl and models.jsonl, generates one
 Magma script per model record under .test-harness/generated, and runs each
@@ -292,7 +292,7 @@ def shell_quote(text):
     return "'" + text.replace("'", "'\\''") + "'"
 
 
-USAGE = """Usage: python3 test_models_py3.py [options]
+USAGE = """Usage: python3 test_models.py [options]
 
 Options:
   --root DIR             dataset root (default: current directory)
