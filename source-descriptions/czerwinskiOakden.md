@@ -21,15 +21,16 @@ B: 1,2,3,4,5,6,7,8
 
 ### Function
 
-czerwinskiOakdenImplementation(label);
+czerwinskiOakdenImplementation(label:spreadSetOnly:=false);
 
 ### Input
 
 label: string as described in the instance data
+spreadSetOnly (optional): return a spread set of matrices for the spread instead of the plane object
 
 ### Output
 
-A Magma PlaneProj object modeling the plane found by Czerwinski and Oakden in their search.
+A Magma PlaneProj object modeling the plane found by Czerwinski and Oakden in their search, unless spreadSetOnly is true, in which case the function provides a sequence of sequences of integers that represent a spread set of matrices.
 
 ### Notes
 Mechanically, Czerwinski and Oakden report their planes using spread sets of matrices. Our implementation records the spread sets, and creates the plane from there.
