@@ -256,7 +256,7 @@ addRegulusReplacementToSpread:=function(phi,psp,oppreg);
 	return psp;
 end function;
 
-/* OK, now we're getting nests in the mix, but we're also planning for mixed replacements as well. Generically, we're going to call a regulus or a nest a "web", and we'd like to get to the point where we can replace a set of pairwise disjoint webs in a regular spread. Fun fact: we don't actually need to store the webs separately. We can just throw them in a single sequence, and sort them by connectivity. More over, we can distinguish a nest from a regulus by size of the connected component. Excellent. */
+/* OK, now we're getting nests in the mix, but we're also planning for mixed replacements as well. Generically, we're going to call a regulus or a nest a "web", and we'd like to get to the point where we can replace a set of pairwise disjoint webs in a regular spread. Fun fact: we don't actually need to store the webs separately. We can just throw them in a single sequence, and sort them by connectivity. Moreover, we can distinguish a nest from a regulus by size of the connected component. Excellent. */
 
 webConnectedComponents:=function(lambdaSNest);
 	vertices:={@ x:x in lambdaSNest @};
