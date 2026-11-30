@@ -14,7 +14,7 @@ Description: Order of ground field for the construction, which must be an odd pr
 P
 =
 Type: Sequence
-Description: Sequence of elements of the prime field GF(p) giving a point of H(7,q) that is not in the H7 ovoid. The sequence must have length 8.
+Description: Sequence of elements of the prime field GF(p) giving a point of H(7,p) that is not in the H7 ovoid. The sequence must have length 8.
 
 ### Example
 ```json

@@ -17,7 +17,7 @@ Description: The vector representation over the prime field of an element of GF(
 reguli
 ======
 Type: Sequence of integers
-Description: A sequence containing the concatenated vector representations of elements of GF(q) over the prime field such that for each field element a in the sequence the corresponding circle {x:N(x) = a} is disjoint from the constructed nest. This occurs when (ac-1)^2-4a is a square in GF(q). These are the reguli that will be reversed in addition to the nest being reversed.
+Description: A sequence containing the concatenated vector representations of elements of GF(q) over the prime field such that for each non-zero field element a in the sequence the corresponding circle {x:N(x) = a} is disjoint from the constructed nest. This occurs when (ac-1)^2-4a is a non-zero square in GF(q). These are the reguli that will be reversed in addition to the nest being reversed.
 
 ### Example
 ```json

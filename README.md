@@ -50,7 +50,7 @@ This dataset is limited to the translation planes of order 25. We hope to use th
   Human-readable descriptions of the sources, their parameters, and references.
 
 - `reference-models/`
-  Each plane comes with a reference model, which is simply a packed incidence structure giving the lines of the plane as sets of integers from 1 through $q^2+q+1$, where $q$ is the order of the plane. The reference model is important because it provides a fixed description of the plane, so that when specific subsets of points of the plane need to be described (e.g., defining derivation sets), they will be given in context of the reference model without privileging or requiring any particular construction technique.
+  Each plane comes with a reference model, which is simply a packed incidence structure giving the lines of the plane as sets of integers from 0 through $q^2+q$, where $q$ is the order of the plane. The library/reference-model.m loader adds one to each point label to match Magma's preferred one-based representation. The reference model is important because it provides a fixed description of the plane, so that when specific subsets of points of the plane need to be described (e.g., defining derivation sets), they will be given in context of the reference model without privileging or requiring any particular construction technique. All references to this model in code (e.g., derivation sets) use one-based indexing.
 
 - `library/`
   The library contains several sets of functions that are useful across multiple sources, e.g. functions for dealing with the Bruck-Bose model for translation planes. In addition, there are library functions which allow the user to load reference models directly in Magma.

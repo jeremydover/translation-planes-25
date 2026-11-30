@@ -32,4 +32,4 @@ P: sequence of integers as above
 
 ### Output
 
-If successful, a Magma PlaneProj object modeling the a Kantor ovoidal section plane.
+If successful, a Magma PlaneProj object modeling a Kantor ovoidal section plane.
