@@ -118,6 +118,7 @@ convertReguliSerializedToLambdaS:=function(phi,reguli);
 	lambdaSSeq:=[];
 	for seq in vectors do
 		lambda,s:=convertRegulusSerializedToLambdaS(phi,seq);
+		if s eq 0 then print "Invalid regulus specification"; return 0; end if;
 		Append(~lambdaSSeq,<lambda,s>);
 	end for;
 	return lambdaSSeq;

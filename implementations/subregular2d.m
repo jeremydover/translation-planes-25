@@ -12,6 +12,7 @@ subregular2dImplementation:=function(q,reguli);
 	phi:=buildFieldStructures(q,2);
 	sp:=makeRegularSpread(phi);
 	lambdaSReguli:=convertReguliSerializedToLambdaS(phi,reguli);
+	if Type(lambdaSReguli) eq RngIntElt then print "Invalid regulus sequence."; return 0; end if;
 	psp:=removeReguliFromRegularSpread(phi,sp,lambdaSReguli);
 	nsp:=replaceReguliInRegularSpread(phi,psp,lambdaSReguli);
 	Pi:=buildTranslationPlane(nsp);
