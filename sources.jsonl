@@ -24,6 +24,8 @@
 {"id":"bakerEbertMixedNestFlockDerived","type":"construction","description":"source-descriptions/bakerEbertMixedNestFlockDerived.md","implementation":"implementations/bakerEbertMixedNestFlockDerived.m"}
 {"id":"hHyperbolicFibration","type":"construction","description":"source-descriptions/hHyperbolicFibration.md","implementation":"implementations/hHyperbolicFibration.m"}
 {"id":"fHyperbolicFibration","type":"construction","description":"source-descriptions/fHyperbolicFibration.md","implementation":"implementations/fHyperbolicFibration.m"}
-{"id":"j0HyperbolicFibration","type":"construction","description":"source-descriptions/j0HyperbolicFibration.md","implementation":"implementations/j0HyperbolicFibration.m"}
 {"id":"j1HyperbolicFibration","type":"construction","description":"source-descriptions/j1HyperbolicFibration.md","implementation":"implementations/j1HyperbolicFibration.m"}
 {"id":"j2HyperbolicFibration","type":"construction","description":"source-descriptions/j2HyperbolicFibration.md","implementation":"implementations/j2HyperbolicFibration.m"}
+{"id":"kantorUnitaryOvoidSection","type":"construction","description":"source-descriptions/kantorUnitaryOvoidSection.md","implementation":"implementations/kantorUnitaryOvoidSection.m"}
+{"id":"ckwBinaryOvoidSection","type":"construction","description":"source-descriptions/ckwBinaryOvoidSection.md","implementation":"implementations/ckwBinaryOvoidSection.m"}
+{"id":"ckwTernaryOvoidSection","type":"construction","description":"source-descriptions/ckwTernaryOvoidSection.md","implementation":"implementations/ckwTernaryOvoidSection.m"}

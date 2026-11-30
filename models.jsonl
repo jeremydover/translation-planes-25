@@ -29,7 +29,6 @@
 {"plane":"pp25-B4","source":"rcNestReplacement","instance":{"id":"web-5-2-0010"}}
 {"plane":"pp25-B5","source":"rcNestReplacement","instance":{"id":"web-5-2-0004"}}
 {"plane":"pp25-B7","source":"rcNestReplacement","instance":{"id":"web-5-2-0007"}}
-
 {"plane":"pp25-S1","source":"rcComplexReplacement","instance":{"id":"complex-5-00006","colorSequence":[0,0,0,0]}}
 {"plane":"pp25-S2","source":"rcComplexReplacement","instance":{"id":"complex-5-00001","colorSequence":[0]}}
 {"plane":"pp25-S2","source":"rcComplexReplacement","instance":{"id":"complex-5-00004","colorSequence":[0,0,0]}}
@@ -43,7 +42,6 @@
 {"plane":"pp25-A6","source":"rcComplexReplacement","instance":{"id":"complex-5-00008","colorSequence":[0,0]}}
 {"plane":"pp25-A7","source":"rcComplexReplacement","instance":{"id":"complex-5-00011","colorSequence":[0,0]}}
 {"plane":"pp25-B6","source":"rcComplexReplacement","instance":{"id":"complex-5-00013","colorSequence":[0,0]}}
-
 {"plane":"pp25-S1","source":"derivation","instance":{"sourcePlane":"pp25-S2","derivationSet":[626,627,628,629,630,631]}}
 {"plane":"pp25-S2","source":"derivation","instance":{"sourcePlane":"pp25-S1","derivationSet":[1,10,151,205,246,358]}}
 {"plane":"pp25-S2","source":"derivation","instance":{"sourcePlane":"pp25-S3","derivationSet":[629,633,637,641,645,649]}}
@@ -62,8 +60,6 @@
 {"plane":"pp25-A4","source":"derivation","instance":{"sourcePlane":"pp25-A2","derivationSet":[630,634,638,642,646,650]}}
 {"plane":"pp25-A4","source":"derivation","instance":{"sourcePlane":"pp25-A8","derivationSet":[626,628,631,641,643,646]}}
 {"plane":"pp25-A8","source":"derivation","instance":{"sourcePlane":"pp25-A4","derivationSet":[628,638,640,641,649,650]}}
-
-
 {"plane":"pp25-S2","source":"hall","instance":{"q":5}}
 {"plane":"pp25-S2","source":"andre","instance":{"q":5,"d":2,"automorphismSequence":[1,0,0]}}
 {"plane":"pp25-S3","source":"andre","instance":{"q":5,"d":2,"automorphismSequence":[1,1,0]}}
@@ -105,4 +101,18 @@
 {"plane":"pp25-S2","source":"j2HyperbolicFibration","instance":{"q":5,"reguli":[0,0,0,0]}}
 {"plane":"pp25-S3","source":"j2HyperbolicFibration","instance":{"q":5,"reguli":[0,0,0,1]}}
 {"plane":"pp25-S4","source":"j2HyperbolicFibration","instance":{"q":5,"reguli":[0,1,0,0]}}
-
+{"plane":"pp25-A3","source":"kantorUnitaryOvoidSection","instance":{"q":5,"P":[0,0,0,0,1,0,0,0]}}
+{"plane":"pp25-A8","source":"kantorUnitaryOvoidSection","instance":{"q":5,"P":[0,0,1,2,0,0,0,0]}}
+{"plane":"pp25-S2","source":"ckwBinaryOvoidSection","instance":{"p":5,"P":[1,3,1,0,0,2,1,2]}}
+{"plane":"pp25-S5","source":"ckwBinaryOvoidSection","instance":{"p":5,"P":[1,2,4,0,2,3,1,0]}}
+{"plane":"pp25-A2","source":"ckwBinaryOvoidSection","instance":{"p":5,"P":[1,2,4,0,3,0,0,0]}}
+{"plane":"pp25-B4","source":"ckwBinaryOvoidSection","instance":{"p":5,"P":[1,2,1,4,1,0,4,1]}}
+{"plane":"pp25-B5","source":"ckwBinaryOvoidSection","instance":{"p":5,"P":[1,1,3,4,3,4,3,3]}}
+{"plane":"pp25-S2","source":"ckwTernaryOvoidSection","instance":{"kind":2,"p":5,"P":[1,3,1,0,0,2,1,2]}}
+{"plane":"pp25-S5","source":"ckwTernaryOvoidSection","instance":{"kind":2,"p":5,"P":[1,2,4,0,2,3,1,0]}}
+{"plane":"pp25-A2","source":"ckwTernaryOvoidSection","instance":{"kind":2,"p":5,"P":[1,2,4,0,3,0,0,0]}}
+{"plane":"pp25-B4","source":"ckwTernaryOvoidSection","instance":{"kind":2,"p":5,"P":[1,2,1,4,1,0,4,1]}}
+{"plane":"pp25-B5","source":"ckwTernaryOvoidSection","instance":{"kind":2,"p":5,"P":[1,1,3,4,3,4,3,3]}}
+{"plane":"pp25-S5","source":"ckwTernaryOvoidSection","instance":{"kind":3,"p":5,"P":[0,0,0,1,2,4,0,3]}}
+{"plane":"pp25-B4","source":"ckwTernaryOvoidSection","instance":{"kind":3,"p":5,"P":[1,2,4,0,3,0,0,0]}}
+{"plane":"pp25-B5","source":"ckwTernaryOvoidSection","instance":{"kind":3,"p":5,"P":[1,2,4,0,2,3,1,0]}}

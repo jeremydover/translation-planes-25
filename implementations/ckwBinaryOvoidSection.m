@@ -1,0 +1,58 @@
+load "library/bruck-bose.m";
+
+ckwBinaryOvoidSectionImplementation:=function(p,P);
+	if not(IsPrime(p)) or IsEven(p) then print "p must be an odd prime"; return 0; end if;
+	if Type(P) ne SeqEnum then print "P must be a sequence"; return 0; end if;
+	if #P ne 8 then print "P must have length 8"; return 0; end if;
+	
+	K:=GF(p);
+	V:=VectorSpace(K,8);
+	L:=Lattice("E",8);
+	x:=L![1/2,1/2,1/2,1/2,1/2,1/2,1/2,1/2];
+	E1:=CloseVectors(L,-1/2*x,1/2*p,1/2*p);
+		
+	S:={x+2*v[1]:v in E1};
+	H7ovoid:={Normalize(V![K!z:z in ElementToSequence(y)]):y in S};
+	
+	Y:=Normalize(V!P);
+	if Norm(Y) ne 0 then print "P is not in H(7,q)"; return 0; end if;
+	if Y in H7ovoid then print "P is in the ovoid of H(7,q)"; return 0; end if;
+	
+	/* Compute the polar of our projection point, pick a hyperplane of that polar and project the ovoid down */
+	polar:=[Norm(Y+e)-Norm(e):e in Basis(V)];
+	Yperp:=Nullspace(Transpose(Matrix(K,1,8,polar)));
+	noY:=[(P[1..i-1] eq [K!0:j in {1..i-1}] and Y[i] ne K!0) select K!1 else K!0:i in {1..8}];
+	A:=Matrix(K,2,8,polar cat noY);
+	S5:=Nullspace(Transpose(A));
+	H5ovoid:={Basis(sub<V|{Y,x}> meet S5)[1]:x in H7ovoid|x in Yperp};
+	
+	/* Get the quadratic form for our restricted Klein quadric */
+	B:=Basis(S5);
+	A:=Matrix(K,6,6,[i eq j select Norm(B[i]) else (i lt j select Norm(B[i]+B[j])-Norm(B[i])-Norm(B[j]) else K!0):i,j in [1..6]]);
+	
+	/* Construct the Witt basis. */
+	H:=QuadraticSpace(A);
+	HS:=HyperbolicSplitting(H);
+	wittBasis:=[];
+	for x in HS[1] do
+		Append(~wittBasis,&+[x[1][i]*B[i]:i in {1..6}]);
+	end for;
+	wittRev:=[];
+	for x in HS[1] do
+		Append(~wittRev,&+[x[2][i]*B[i]:i in {1..6}]);
+	end for;
+	wittBasis cat:= Reverse(wittRev);
+	
+	/* Now calculuate the spread using Plucker coordinates */
+	sp:=[];
+	for x in H5ovoid do
+		plucker:=Matrix(K,4,4,[0,(x,wittBasis[6]),(x,wittBasis[5]),(x,wittBasis[4]),
+						 	   -(x,wittBasis[6]),0,-(x,wittBasis[3]),(x,wittBasis[2]),
+							   -(x,wittBasis[5]),(x,wittBasis[3]),0,-(x,wittBasis[1]),
+							   -(x,wittBasis[4]),-(x,wittBasis[2]),(x,wittBasis[1]),0]);
+		Append(~sp,Rowspace(plucker));
+	end for;
+	
+	Pi:=buildTranslationPlane(sp);
+	return Pi;
+end function;
