@@ -37,5 +37,3 @@ n: degree of extension field to modify to create nearfield
 ### Output
 
 A Magma PlaneProj object modeling the Dickson nearfield plane of order q^n.
-
-### Notes

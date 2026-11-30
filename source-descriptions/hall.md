@@ -27,7 +27,7 @@ hallImplementation(q);
 q: integer that is a power of a prime, possibly itself a prime
 
 ### Output
-A Magma PlaneProj object modeling the Hall plane of order q^2, specifically a Magma PlaneProj object
+A Magma PlaneProj object modeling the Hall plane of order q^2.
 
 ### Notes
 The Hall plane construction requires an irreducible polynomial of degree 2; the reference implementation uses Magma's canonical degree 2 field extension via Conway polynomials to select such a polynomial. The planes constructed are isomorphic regardless of the polynomial used.

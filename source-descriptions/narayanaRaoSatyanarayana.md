@@ -27,5 +27,3 @@ r: an odd integer at least 1
 ### Output
 
 A Magma PlaneProj object modeling the Narayana Rao-Satyanarayana plane.
-
-### Notes

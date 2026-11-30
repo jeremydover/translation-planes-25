@@ -33,5 +33,3 @@ c: sequence of integers representing a field element as above
 ### Output
 
 If successful, a Magma PlaneProj object modeling a mixed nest plane of order q^2.
-
-### Notes

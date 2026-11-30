@@ -17,7 +17,7 @@ Description: Constructed dimension of the André quasifield over its kernel. Act
 automorphismSequence
 ====================
 Type: Sequence of q-2 integers, each between 0 and d-1, inclusive
-Description: The integer x in position i of this sequence (1-based indices) indicates the quasifield multiplication a*b = a^{q^x}b for all b with Norm(w^i), where w is a primitive element of GF(q). In particular, the identity automorphism is represented by 0.
+Description: The integer x in position i of this sequence (1-based indices) indicates the quasifield multiplication a*b = a^{q^x}b for all b with Norm(b)=w^i, where w is a primitive element of GF(q). In particular, the identity automorphism is represented by 0.
 
 ### Example
 ```json
@@ -39,5 +39,3 @@ automorphismSequence: sequence of q-2 integers, each between 0 and d-1, inclusiv
 ### Output
 
 A Magma PlaneProj object modeling the André plane of order q^d defined by the given automorphism sequence.
-
-### Notes

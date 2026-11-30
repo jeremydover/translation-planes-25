@@ -36,5 +36,3 @@ q: integer that is a power of an odd prime, possibly itself a prime
 ### Output
 
 If successful, a Magma PlaneProj object modeling the Fisher Flock/q-nest plane of order q^2.
-
-### Notes

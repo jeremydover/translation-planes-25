@@ -23,6 +23,4 @@ heringQuasifieldImplementation(q);
 q: integer that is a power of a prime, possibly itself a prime. q must be equivalent to 5 (mod 6).
 
 ### Output
-A Magma PlaneProj object modeling the Hering quasifield plane of order q^2, specifically a Magma PlaneProj object
-
-### Notes
+A Magma PlaneProj object modeling the Hering quasifield plane of order q^2.

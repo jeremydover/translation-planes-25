@@ -44,5 +44,3 @@ mu: sequence of integers representing a field element as above
 ### Output
 
 If successful, a Magma PlaneProj object modeling a (q-1)-nest plane of order q^2 which has been derived using one of the reguli in the defining bundle disjoint from the nest.
-
-### Notes

@@ -31,5 +31,3 @@ index: one of the strings "I","II","III","IV","V","VI","VII"
 ### Output
 
 A Magma PlaneProj object modeling the exceptional nearfield plane associated with an irregular Zassenhaus nearfield.
-
-### Notes

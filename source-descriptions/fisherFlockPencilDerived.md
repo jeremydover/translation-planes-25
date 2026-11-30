@@ -34,7 +34,7 @@ fisherFlockPencilDerivedImplementation(q,a);
 ### Input
 
 q: integer that is a power of an odd prime, possibly itself a prime
-a: sequence of integers selecting a circle which corresponds to a reversable regulus
+a: sequence of integers selecting a circle which corresponds to a reversible regulus
 
 ### Output
 

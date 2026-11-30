@@ -39,5 +39,3 @@ reguli: a sequence of integers representing one or more field elements as above
 ### Output
 
 If successful, a Magma PlaneProj object modeling a mixed nest plane of order q^2 which has been derived with respect to the reguli given.
-
-### Notes

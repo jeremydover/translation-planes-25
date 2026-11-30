@@ -35,5 +35,3 @@ b: sequence of integers representing a field element as above
 ### Output
 
 If successful, a Magma PlaneProj object modeling a (q-1)-nest plane of order q^2 which has been derived using one of the reguli from the companion nest, as all such reguli are definitionally in the same orbit under an automorphism group that fixes the original nest, the planes obtained from reversing any of the corresponding reguli will be isomorphic.
-
-### Notes

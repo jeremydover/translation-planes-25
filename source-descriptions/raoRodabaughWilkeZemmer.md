@@ -38,5 +38,3 @@ subindex: an integer constrained as in the instance data above
 ### Output
 
 A Magma PlaneProj object modeling the C-system plane derived from an exceptional nearfield plane.
-
-### Notes

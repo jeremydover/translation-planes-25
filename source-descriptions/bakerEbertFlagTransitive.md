@@ -12,7 +12,7 @@ Description: Order of ground field for flag-transitive construction; q must be a
 s
 =
 Type: Integer
-Description: s is an odd integer between 1 and q^2, inclusive, that defines the line whose orbit under and appropriate subgroup of the Singer group defines a half-spread of PG(3,q).
+Description: s is an odd integer between 1 and q^2, inclusive, that defines the line whose orbit under an appropriate subgroup of the Singer group defines a half-spread of PG(3,q).
 
 r
 =
@@ -38,7 +38,7 @@ r: integer
 
 ### Output
 
-If successful, a Magma PlaneProj object modeling the a flag-transitive plane of order q^2.
+If successful, a Magma PlaneProj object modeling a flag-transitive plane of order q^2.
 
 ### Notes
 Not all combinations of s and r will actually create a full spread. The Baker-Ebert construction guarantees that some r exists for any given s, but is not constructive.

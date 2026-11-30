@@ -39,5 +39,3 @@ reguli: a sequence of q-1 0/1 integers indicating which regulus should be picked
 ### Output
 
 If successful, a Magma PlaneProj object modeling a plane spawned from the J1-fibration as described in Baker et al.
-
-### Notes

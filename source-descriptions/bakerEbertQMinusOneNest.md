@@ -35,5 +35,3 @@ b: sequence of integers representing a field element as above
 ### Output
 
 If successful, a Magma PlaneProj object modeling a (q-1)-nest plane of order q^2.
-
-### Notes

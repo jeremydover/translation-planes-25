@@ -29,6 +29,4 @@ sourcePlane: string identifying the plane in the database
 derivationSet: Sequence of integers representing points in the reference model (1-based)
 
 ### Output
-A Magma PlaneProj object modeling the derived plane, specifically a Magma PlaneProj object
-
-### Notes
+A Magma PlaneProj object modeling the derived plane.
