@@ -195,6 +195,16 @@ end function;
 
 /* Now the question is how do we reverse a regulus in a spread which is not regular, and thus does not have an underlying model as the inversive plane. We no longer have a circle inversion model, so we're just left with vector spaces. From a data perspective, we really only want our JSON to be storing prime field elements; however, blowing up the vector spaces to the prime field if the ground field is not prime gives us the reconstruction problem, very concretely in order 64, which is in our design space. Suppose we have a regulus in PG(3,8). As a vector space, each element is a 2-dimensional subspace over GF(8), with the points being the 1-dimensional subspaces. But in the expansion, each regulus line is a 6-dimensional vector space over GF(2), with the points be a set of 9 3-dimensional subspaces. But which 9? So to make this work, in the abstract sense we need to use a different data structure for reguli...we have to keep the field structure around. So we may assume that a regulus will be given as a sequence of q+1 2-dimensional subspaces over GF(q), where q need not be prime.*/
 
+findRegulus:=function(lines);
+	W:=Generic(lines[1]);
+	K:=Field(W);
+	e1:=Basis(lines[1])[1];
+	e2:=Basis(lines[1])[2];
+	e1p:=Rep({x:x in lines[2]|e1+x in lines[3]});
+	e2p:=Rep({x:x in lines[2]|e2+x in lines[3]});
+	return {sub<W|{e1,e2}>} join {sub<W|{k*e1+e1p,k*e2+e2p}>:k in K};
+end function;
+
 findOppositeRegulus:=function(regulus);
 	W:=Generic(regulus[1]);
 	K:=Field(W);

@@ -1,6 +1,10 @@
 {"id":"czerwinskiOakden","type":"catalog","description":"source-descriptions/czerwinskiOakden.md","implementation":"implementations/czerwinskiOakden.m"}
 {"id":"rcNestReplacement","type":"catalog","description":"source-descriptions/rcNestReplacement.md","implementation":"implementations/rcNestReplacement.m"}
 {"id":"rcComplexReplacement","type":"catalog","description":"source-descriptions/rcComplexReplacement.md","implementation":"implementations/rcComplexReplacement.m"}
+{"id":"bruenChains","type":"catalog","description":"source-descriptions/bruenChains.md","implementation":"implementations/bruenChains.m"}
+{"id":"consonantNests","type":"catalog","description":"source-descriptions/consonantNests.md","implementation":"implementations/consonantNests.m"}
+{"id":"walkerSL2q","type":"catalog","description":"source-descriptions/walkerSL2q.md","implementation":"implementations/walkerSL2q.m"}
+{"id":"royleDeficiencyOneHyperbolicFlocks","type":"catalog","description":"source-descriptions/royleDeficiencyOneHyperbolicFlocks.md","implementation":"implementations/royleDeficiencyOneHyperbolicFlocks.m"}
 
 {"id":"derivation","type":"transform","description":"source-descriptions/derivation.md","implementation":"implementations/derivation.m"}
 
