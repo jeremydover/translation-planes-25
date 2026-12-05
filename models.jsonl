@@ -66,6 +66,7 @@
 {"plane":"pp25-A4","source":"derivation","instance":{"sourcePlane":"pp25-A8","derivationSet":[626,628,631,641,643,646]}}
 {"plane":"pp25-A8","source":"derivation","instance":{"sourcePlane":"pp25-A4","derivationSet":[628,638,640,641,649,650]}}
 {"plane":"pp25-S2","source":"hall","instance":{"q":5}}
+{"plane":"pp25-S1","source":"andre","instance":{"q":5,"d":2,"automorphismSequence":[0,0,0]}}
 {"plane":"pp25-S2","source":"andre","instance":{"q":5,"d":2,"automorphismSequence":[1,0,0]}}
 {"plane":"pp25-S3","source":"andre","instance":{"q":5,"d":2,"automorphismSequence":[1,1,0]}}
 {"plane":"pp25-S4","source":"andre","instance":{"q":5,"d":2,"automorphismSequence":[1,0,1]}}
