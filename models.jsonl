@@ -98,6 +98,8 @@
 {"plane":"pp25-A2","source":"bruenChains","instance":{"label":"BEW-single-1"}}
 {"plane":"pp25-B7","source":"bruenChains","instance":{"label":"WD-single-1"}}
 {"plane":"pp25-A1","source":"bruenChains","instance":{"label":"WD-double-1"}}
+{"plane":"pp25-A2","source":"bruenChains","instance":{"label":"WD-cross-1"}}
+{"plane":"pp25-B5","source":"bruenChains","instance":{"label":"WD-cross-2"}}
 {"plane":"pp25-B3","source":"consonantNests","instance":{"label":"5-0001-0002-1"}}
 {"plane":"pp25-B3","source":"consonantNests","instance":{"label":"5-0003-0006-2"}}
 {"plane":"pp25-B4","source":"consonantNests","instance":{"label":"5-0002-0006-2"}}

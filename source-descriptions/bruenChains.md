@@ -15,7 +15,9 @@ Description: A label describing the nest to be replaced. Possible values are:
   "BEW-single-1" - the single tab of chains found and described by Baker et al.
   "WD-single-1" - a single tab found in the replaceable complexes dataset
   "WD-double-1" - a double tab found in the replaceable complexes dataset
-
+  "WD-cross-1" - a cross-tab found in the replaceable complexes dataset
+  "WD-cross-2" - a cross-tab found in the replaceable complexes dataset
+  
 ### Example
 ```json
 {"label":"Bruen-chain-1"}
