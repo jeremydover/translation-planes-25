@@ -7,6 +7,7 @@
 {"id":"royleDeficiencyOneHyperbolicFlocks","type":"catalog","description":"source-descriptions/royleDeficiencyOneHyperbolicFlocks.md","implementation":"implementations/royleDeficiencyOneHyperbolicFlocks.m"}
 
 {"id":"derivation","type":"transform","description":"source-descriptions/derivation.md","implementation":"implementations/derivation.m"}
+{"id":"biRegulusSwitch","type":"transform","description":"source-descriptions/biRegulusSwitch.md","implementation":"implementations/biRegulusSwitch.m"}
 
 {"id":"hall","type":"construction","description":"source-descriptions/hall.md","implementation":"implementations/hall.m"}
 {"id":"andre","type":"construction","description":"source-descriptions/andre.md","implementation":"implementations/andre.m"}
@@ -33,3 +34,5 @@
 {"id":"kantorUnitaryOvoidSection","type":"construction","description":"source-descriptions/kantorUnitaryOvoidSection.md","implementation":"implementations/kantorUnitaryOvoidSection.m"}
 {"id":"ckwBinaryOvoidSection","type":"construction","description":"source-descriptions/ckwBinaryOvoidSection.md","implementation":"implementations/ckwBinaryOvoidSection.m"}
 {"id":"ckwTernaryOvoidSection","type":"construction","description":"source-descriptions/ckwTernaryOvoidSection.md","implementation":"implementations/ckwTernaryOvoidSection.m"}
+{"id":"diagonalBiquadricFibration","type":"construction","description":"source-descriptions/diagonalBiquadricFibration.md","implementation":"implementations/diagonalBiquadricFibration.m"}
+{"id":"biquadricFibration","type":"construction","description":"source-descriptions/biquadricFibration.md","implementation":"implementations/biquadricFibration.m"}
