@@ -36,3 +36,4 @@
 {"id":"ckwTernaryOvoidSection","type":"construction","description":"source-descriptions/ckwTernaryOvoidSection.md","implementation":"implementations/ckwTernaryOvoidSection.m"}
 {"id":"diagonalBiquadricFibration","type":"construction","description":"source-descriptions/diagonalBiquadricFibration.md","implementation":"implementations/diagonalBiquadricFibration.m"}
 {"id":"biquadricFibration","type":"construction","description":"source-descriptions/biquadricFibration.md","implementation":"implementations/biquadricFibration.m"}
+{"id":"kantorLikeableI","type":"construction","description":"source-descriptions/kantorLikeableI.md","implementation":"implementations/kantorLikeableI.m"}

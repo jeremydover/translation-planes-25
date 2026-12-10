@@ -169,3 +169,4 @@
 {"plane":"pp25-B5","source":"diagonalBiquadricFibration","instance":{"q":5,"fibration":[0,0,1,4,1,4,2,3,2,3,1,4],"bireguli":[0,0,0]}}
 {"plane":"pp25-B8","source":"diagonalBiquadricFibration","instance":{"q":5,"fibration":[0,0,1,2,1,2,1,2,3,4,3,4],"bireguli":[0,0,0]}}
 {"plane":"pp25-S3","source":"diagonalBiquadricFibration","instance":{"q":5,"fibration":[0,0,1,2,1,2,1,2,3,4,3,4],"bireguli":[0,1,1]}}
+{"plane":"pp25-A3","source":"kantorLikeableI","instance":{"q":5}}
